@@ -1,0 +1,19 @@
+# Core UI
+streamlit>=1.36
+
+# Browser automation (NOT Selenium)
+playwright>=1.44
+
+# HTML parsing
+beautifulsoup4>=4.12
+lxml>=5.2
+
+# HTTP downloads
+requests>=2.32
+
+# Data handling / validation
+pandas>=2.2
+openpyxl>=3.1          # Excel support (future-proofing)
+
+# Background scheduling
+APScheduler>=3.10
